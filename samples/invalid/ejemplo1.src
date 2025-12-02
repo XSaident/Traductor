@@ -1,0 +1,17 @@
+program EjemploConErrores() {
+
+    int edad
+    float precio;
+    string nombre
+
+    edad = 25
+    precio = 99.5;
+    nombre = "Luis Perez";
+
+    print(nombre;
+    print(edad * 2);
+    print(precio)
+
+    int otro;
+    otro = valorNoDefinido;
+}

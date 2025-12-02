@@ -1,0 +1,13 @@
+program RegistroUsuario() {
+    string persona;
+    int anios;
+    float costo;
+
+    persona = "María Rivera";
+    anios = 28;
+    costo = 120.50;
+
+    print(persona);
+    print(anios);
+    print(costo);
+}

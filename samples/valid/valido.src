@@ -1,0 +1,17 @@
+program Complejo() {
+
+    int edad;
+    float precio;
+    string nombre;
+
+    edad = 30;
+    precio = 45.50;
+    nombre = "Ana";
+
+    imprimirMensaje(nombre);
+    duplicar();
+    print(nombre);
+    print(edad);
+    print(precio);
+
+}

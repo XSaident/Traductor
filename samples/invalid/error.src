@@ -1,0 +1,5 @@
+program Prueba2() {
+    int x;
+    x = 10;
+    print(x + 2);
+}
